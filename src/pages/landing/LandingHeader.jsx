@@ -85,9 +85,9 @@ export default function LandingHeader() {
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           className="block lg:hidden p-2 rounded-lg"
         >
-          <span className='block w-6 h-0.5 bg-black dark:bg-white'></span>
-          <span className='block w-6 h-0.5 bg-black dark:bg-white mt-1.5'></span>
-          <span className='block w-6 h-0.5 bg-black dark:bg-white mt-1.5'></span>
+          <span className='block w-6 h-0.5 bg-black dark:bg-black'></span>
+          <span className='block w-6 h-0.5 bg-black dark:bg-black mt-1.5'></span>
+          <span className='block w-6 h-0.5 bg-black dark:bg-black mt-1.5'></span>
          
         </button>
         
@@ -101,7 +101,7 @@ export default function LandingHeader() {
           navbarOpen ? 'translate-x-0' : 'translate-x-full'
         } z-50" >
           <div className='flex items-center justify-between p-4'>
-          <h2 className='text-lg font-bold text-black dark:text-white'>
+          <h2 className='text-lg font-bold text-black dark:text-black'>
             Menu
           </h2>
           <button
@@ -112,7 +112,7 @@ export default function LandingHeader() {
               width='24'
               height='24'
               viewBox='0 0 24 24'
-              className='text-black dark:text-white'>
+              className='text-black dark:text-black w-6 h-6'>
               <path
                 fill='none'
                 stroke='currentColor'
@@ -144,7 +144,7 @@ export default function LandingHeader() {
         </div>
         
           
-           <div className='flex flex-col p-4 w-full'>
+           {/* <div className='flex flex-col p-4 w-full'>
             {token ? (
               <Link
                 to="/orders"
@@ -162,7 +162,7 @@ export default function LandingHeader() {
                 Acceso Sistema
               </Link>
             )}
-          </div>
+          </div> */}
         </div>
         
       )}
