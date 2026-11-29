@@ -13,7 +13,7 @@ export default function LandingContact() {
         <h1 className="text-4xl sm:text-5xl font-extrabold text-midnight_text mt-5 tracking-tight borderpass">
           Ponte en Contacto
         </h1>
-        <p className="text-gray dark:text-white/70 text-base font-semibold leading-relaxed">
+        <p className="text-gray dark:text-gray/70 text-base font-semibold leading-relaxed">
           Recibe asesoramiento técnico y presupuestos personalizados sin compromiso. Estamos listos para atender tus inquietudes.
         </p>
       </div>

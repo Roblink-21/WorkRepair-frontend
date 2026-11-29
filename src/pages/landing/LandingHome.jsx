@@ -95,14 +95,14 @@ export default function LandingHome() {
           data-aos-duration='1000'>
           <div className='flex gap-2 items-center'>
             <span className='w-3 h-3 rounded-full bg-success'></span>
-            <span className='font-medium text-midnight_text text-sm dark:text-white/50'>
+            <span className='font-medium text-midnight_text text-sm dark:text-gray'>
               Servicio Técnico Garantizado
             </span>
           </div>
-          <h1 className='text-midnight_text font-bold dark:text-white text-4xl  md:text-5xl md:leading-[1.15]'>
+          <h1 className='text-midnight_text font-bold dark:text-gray text-4xl  md:text-5xl md:leading-[1.15]'>
             Cada reparación es una obra de precisión. 
           </h1>
-          <p className='text-grey dark:text-white/70 text-xl font-semibold'>
+          <p className='text-grey dark:text-gray/70 text-xl font-semibold'>
             Cuidamos hasta el último detalle en mantenimiento de línea blanca, refrigeración, placas electrónicas y más.
           </p>
            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">

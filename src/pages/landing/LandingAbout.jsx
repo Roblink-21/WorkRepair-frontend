@@ -13,7 +13,7 @@ export default function LandingAbout() {
         <h1 className="text-midnight_text mt-5 text-4xl sm:text-5xl font-extrabold tracking-tight borderpass">
           Sobre Nosotros
         </h1>
-        <p className="text-gray dark:text-white/70 text-base font-semibold leading-relaxed">
+        <p className="text-gray dark:text-gray/70 text-base font-semibold leading-relaxed">
           Somos una empresa en crecimiento dedicada a ofrecer apoyo y asesoramiento personalizado para la máxima tranquilidad y satisfacción de nuestros clientes.
         </p>
       </div>
@@ -21,19 +21,19 @@ export default function LandingAbout() {
       {/* MAIN STORY & IMAGE */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center reveal-contentleft ">
         <div className="space-y-6">
-          <h2 className="text-2xl text-midnight_text font-bold dark:text-white">
+          <h2 className="text-2xl text-midnight_text font-bold dark:text-gray">
             Experiencia, Dedicación y Servicio Cercano
           </h2>
-          <p className="text-gray dark:text-white/70 text-base font-semibold text-sm leading-relaxed">
+          <p className="text-gray dark:text-gray/70 text-base font-semibold text-sm leading-relaxed">
             Con una sólida trayectoria en el sector de soporte técnico en Quito y sus alrededores, nuestro equipo de profesionales altamente capacitados trabaja diariamente para brindar un servicio rápido, eficiente y personalizado.
           </p>
-          <p className="text-gray dark:text-white/70 text-base font-semibold text-sm leading-relaxed">
+          <p className="text-gray dark:text-gray/70 text-base font-semibold text-sm leading-relaxed">
             Entendemos el valor de tus electrodomésticos y equipos industriales, por lo cual abordamos cada diagnóstico con meticulosidad para garantizar resultados duraderos.
           </p>
 
           <div className="space-y-3 pt-2">
             {['Diagnóstico preciso y honesto', 'Reparación con repuestos garantizados', 'Mantenimiento preventivo periódico'].map((item, idx) => (
-              <div key={idx} className="flex items-center gap-3 text-gray dark:text-white/70 text-base font-semibold text-sm font-semibold">
+              <div key={idx} className="flex items-center gap-3 text-gray dark:text-gray/70 text-base font-semibold text-sm font-semibold">
                 <CheckCircle2 className="w-5 h-5 text-green-400 shrink-0" />
                 <span>{item}</span>
               </div>

@@ -164,7 +164,7 @@ return axiosBase.replace(/\/$/, '') + path; // fallback simple
         <h1 className="text-3xl sm:text-4xl font-black text-midnight_text tracking-tight borderpass">
           Consulta el Estado de tu Equipo
         </h1>
-        <p className="text-gray dark:text-white/70 text-base font-semibold text-sm">
+        <p className="text-gray dark:text-gray/70 text-base font-semibold text-sm">
           Ingresa el código o enlace público de seguimiento proporcionado por nuestro taller para ver el avance de tu orden.
         </p>
 

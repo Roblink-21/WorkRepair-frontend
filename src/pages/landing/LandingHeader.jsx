@@ -21,7 +21,7 @@ export default function LandingHeader() {
    ];
 
   return (
-    <header className="fixed h-24 top-0 py-1 z-50 w-full dark:bg-transparent transition-all ${
+    <header className="fixed h-24 top-0 py-1 z-50 w-full transition-all ${
         sticky
           ? 'shadow-lg bg-white dark:shadow-dark-md dark:bg-darklight!'
           : 'shadow-none'

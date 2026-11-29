@@ -48,7 +48,7 @@ export default function LandingServices() {
         <h1 className="text-4xl sm:text-5xl font-extrabold text-midnight_text mt-5 tracking-tight borderpass">
           Nuestras Especialidades
         </h1>
-        <p className="text-gray dark:text-white/70 text-base font-semibold leading-relaxed">
+        <p className="text-gray dark:text-gray/70 text-base font-semibold leading-relaxed">
           Ofrecemos cobertura técnica completa en Quito con personal certificado y atención presencial de alta respuesta.
         </p>
       </div>
